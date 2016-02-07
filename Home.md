@@ -10,4 +10,5 @@ Compressed Blocks is meant to be played with...
 * Industrial Craft 2
 * Thermal Expansion
 * Tinkers' Construct
-...though it still works without!
+
+...but it does work without them!
