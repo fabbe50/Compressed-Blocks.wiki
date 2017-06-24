@@ -1,8 +1,8 @@
 Welcome to the Compressed Blocks wiki!
 
 Compressed Blocks is meant to be played with...
-* Extra Utilities
+* [Extra Utilities 2](https://minecraft.curseforge.com/projects/extra-utilities)
 
 ...but it does work without them!
 
-This mod requires TFICore.
+This mod requires [TFICore](https://minecraft.curseforge.com/projects/tficore).
