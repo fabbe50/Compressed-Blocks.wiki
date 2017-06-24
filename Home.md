@@ -6,3 +6,4 @@ Compressed Blocks is meant to be played with...
 ...but it does work without them!
 
 This mod requires [TFICore](https://minecraft.curseforge.com/projects/tficore).
+Using [JEI](https://minecraft.curseforge.com/projects/just-enough-items-jei) is recommended.
