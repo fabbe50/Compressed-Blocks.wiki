@@ -1,10 +1,10 @@
 ### Food
-* Nutrient Block
-* Ender Apple
-* Enchanted Ender Apple
-* Bowl of Food
-* Soup
-* Milk Flask (Clears Potion Effects)
+* Nutrient Block           (+20 food, +20 Saturation)
+* Ender Apple              (+10 food, +15 Saturation)
+* Enchanted Ender Apple    (+10 food, +15 Saturation)
+* Bowl of Food             (+10 food, +15 Saturation)
+* Soup                     (+15 food, +25 Saturation)
+* Milk Flask               (Clears Potion Effects)
 
 ### Tools
 * Bedrock Breaker
