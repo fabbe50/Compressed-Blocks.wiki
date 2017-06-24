@@ -1,0 +1,1 @@
+Send your suggestions [here](https://goo.gl/forms/1Kl6OUsVEo9qUMA73)! For issues and bugs use the issues page.
